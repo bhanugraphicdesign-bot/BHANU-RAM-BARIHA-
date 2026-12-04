@@ -1,0 +1,6 @@
+{
+  "name": "BanaoAI",
+  "description": "AI chatbot that builds responsive websites and mobile web apps through natural conversation in Hindi, Hinglish, or English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
